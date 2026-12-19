@@ -123,7 +123,7 @@ void LilygoT5_47PlusDisplay::on_safe_shutdown() {
   // Fully power off the EPD supply before entering deep sleep.
   // The e-paper retains its image without power, so this is safe.
   epd_poweroff();
-  ESP_LOGD(TAG, "EPD powered off for shutdown");
+  ESP_LOGD(TAG, "FORK v2, EPD powered off for shutdown");
 }
 
 }  // namespace lilygo_t5_47_plus
